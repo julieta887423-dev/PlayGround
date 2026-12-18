@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/>
+  <title>Marvel Kombat: Eternity Clash</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="ui">
+    <header class="topbar">
+      <div class="brand"><span>MARVEL</span><b>KOMBAT</b></div>
+      <div id="roundLabel">ROUND 1</div>
+      <button id="soundBtn" aria-label="Som">SOM: ON</button>
+    </header>
+
+    <section id="selectScreen" class="screen active">
+      <div class="select-title"><small>ESCOLHA SEU</small><h1>GUERREIRO</h1></div>
+      <div id="roster" class="roster"></div>
+      <div class="versus">VS</div>
+      <button id="fightBtn" class="fight-btn">INICIAR COMBATE</button>
+      <div class="controls-hint">WASD / SETAS • J SOCO • K CHUTE • L ESPECIAL • SHIFT BLOQUEIO</div>
+    </section>
+
+    <section id="fightScreen" class="screen">
+      <div class="hud">
+        <div class="fighter-hud leftHud"><div id="p1Name" class="name"></div><div class="bar"><div id="p1Health"></div></div><div class="energy"><div id="p1Energy"></div></div></div>
+        <div class="timer" id="timer">60</div>
+        <div class="fighter-hud rightHud"><div id="p2Name" class="name"></div><div class="bar"><div id="p2Health"></div></div><div class="energy"><div id="p2Energy"></div></div></div>
+      </div>
+      <div id="announce" class="announce">FIGHT</div>
+      <div id="touchControls" class="touch-controls">
+        <div class="touch-left"><button data-key="a">◀</button><button data-key="d">▶</button></div>
+        <div class="touch-right"><button data-key="j">J</button><button data-key="k">K</button><button data-key="l">L</button></div>
+      </div>
+    </section>
+
+    <section id="endScreen" class="screen">
+      <div class="select-title"><small>COMBATE</small><h1 id="winnerText">VITÓRIA</h1></div>
+      <button id="rematchBtn" class="fight-btn">REVANCHE</button>
+      <button id="selectBtn" class="fight-btn dark">SELEÇÃO</button>
+    </section>
+  </section>
+  <script src="game.js"></script>
+</body>
+</html>
